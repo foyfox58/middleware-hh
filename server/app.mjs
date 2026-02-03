@@ -41,8 +41,6 @@ app.post("/assignments", (req, res) => {
       message: "Content length must be between 500 and 1000 characters",
     });
   }
-  // สมมุติว่าตรงนี้มีโค้ดที่เขียน Query เชื่อมต่อกับฐานข้อมูล
-  // เพื่อสร้าง Assignment เขียนเอาไว้แล้ว
   return res.status(201).json({ message: "Create assignment successfully" });
 });
 
